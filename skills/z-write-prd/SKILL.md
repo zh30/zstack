@@ -64,6 +64,9 @@ identifiers, and code terms in their natural form.
     words and a default full PRD at or below 5,000 whitespace-delimited words
     (draft target: 4,700). Cut repetition and implementation detail before P0
     acceptance criteria or the Evidence handoff.
+11. **Top-down + 2-4 parts.** Start every major section with a one-sentence conclusion or decision. Break the PRD into 2-4 main parts. Explicitly choose and label one of the six basic writing structures: categorical, comparative, evaluative, chronological, sequential, or causal.
+12. **Concrete support mandatory (principle 6).** Every core claim, requirement, or success metric must be backed by a specific, verifiable example, user behavior, number, quote (if provided), or concrete acceptance scenario. Delete or demote unsupported claims.
+13. **Active, simple, verb-preferring language.** Prefer short sentences (≤25 words), active voice, and verbs over nominalizations. Cut needless words, self-reference, and degree adverbs. Use parallel forms in all lists and tables.
 
 ---
 
@@ -208,8 +211,24 @@ After the PRD, give a short postscript in chat (not inside the doc unless asked)
 | Tables for personas, scope, metrics | Fake precision (exact TAM with no source) |
 | Call assumptions out | Hide uncertainty in confident tone |
 | Cut ruthlessly for MVP | Kitchen-sink roadmap disguised as v1 |
+| Start sections with a decision sentence | Bury the conclusion |
+| Back every claim with a concrete example | Abstract statements without support |
+| Active voice + verbs over nouns | Nominalizations and passive |
+| Parallel structure in lists | Inconsistent list forms |
 
 **Voice:** professional product manager; direct; collaborative; no condescension.
+
+## Writing Principles (Little Red Writing Book)
+
+Apply these before final delivery:
+
+- **Top-down:** Conclusion first in every major section.
+- **Break down:** 2-4 parts maximum for the core document.
+- **Six structures:** Label the chosen structure (categorical / comparative / evaluative / chronological / sequential / causal).
+- **Concrete support:** No core claim without a specific example or scenario.
+- **Simplicity & active:** Short sentences, active voice, favor verbs, cut needless words.
+- **Parallel forms:** All series and lists must be parallel.
+- **Multi-pass:** First draft for structure + examples; second draft for subtraction only.
 
 ## Collaboration with other zstack skills
 
